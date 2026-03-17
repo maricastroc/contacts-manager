@@ -11,5 +11,5 @@ def validate_email(email: str) -> None:
         raise ValueError("Invalid email.")
     
 def validate_number(number: str) -> None:
-  if not re.match(r"^\+?[\d\s\-\(\)]+$", number):
-      raise ValueError("Invalid phone number.")
+    if not re.match(r"^\+?[\d\s\-\(\)]+$", number):
+        raise ValueError("Invalid phone number.")
